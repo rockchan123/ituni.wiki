@@ -8,7 +8,7 @@ npm install -g cordova ionic
 
 2. Create Ionic project: `ionic start` will create an app from a template. You can list all templates with the `--list` option.
 ```
-ionic start appName templateName
+ionic start [<appName>] [<templateName>]
 ```
 
 3. Run the application on browser: `ionic serve` will start local web development server, you can serve with `--lab ` option to see multiple platforms at once   
