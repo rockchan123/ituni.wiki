@@ -30,3 +30,8 @@ ionic cordova plugin [<action>] [<plugin>]
 ```
 ionic cordova build [<platform>]
 ```
+
+## Useful Cordova Plugin and Ionic Native API
+* [Social Sharing](http://ionicframework.com/docs/native/social-sharing/) Plugin for sharing information to social apps, for example, whatsapp and wechat.
+* [Secure Storage](http://ionicframework.com/docs/native/secure-storage/) Plugin for storing app data in device secure store, for example, password.
+* [Native Storage](http://ionicframework.com/docs/native/native-storage/) Plugin for storing app data in device native store rather than browser localstore. However, this plugin will throw an exception at non-cordova environment and it is different for local development with ionic serve. Yo may consider to check the current platform and use ionic-storage if the application is running on non-cordova environment, for example, local browser.
