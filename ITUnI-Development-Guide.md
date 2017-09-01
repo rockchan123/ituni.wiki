@@ -1,5 +1,3 @@
-# ITUnI Development Guide
-
 Framework for building ITUnI App Module: [Ionic Framework](http://ionicframework.com/)
 
 ## Get Started with Ionic
